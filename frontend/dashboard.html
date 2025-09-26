@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Women's Safety Alert System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY"></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Welcome, <span id="userName"></span></h2>
+        <div id="map" style="height: 300px; width: 100%;"></div>
+        <div class="zone-indicator" id="zoneStatus"></div>
+        <button id="sosButton" class="sos-btn">🚨 Send SOS Alert</button>
+        <p><a href="contacts.html">Manage Emergency Contacts</a></p>
+        <p><a href="login.html" id="logoutBtn">Logout</a></p>
+    </div>
+    <script src="js/map.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
